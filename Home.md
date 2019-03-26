@@ -10,13 +10,13 @@ Clone o repositório. Abra o Eclipse IDE e clique em file->importar. Você deve 
 
 No seu Package Explorer irá aparecer 3 pastas: gameover, gameovercore e gameoverdesktop.
 
-###Configuração
+### Configuração
 Temos que alterar na pasta gameoverdesktop o destino da pasta assets. Clique com o botão direito.
 RunAs-> Run Config -> Arguments -> Working directory -> Other (radio button).
 Depois de selecionar Other, clique no botão Workspace.
 e mudar o file path para: gameovercore -> assets
 
-###Executando
+### Executando
 Clique com o botão direito na pasta gameoverdesktop -> run As -> javaApplication
 Caso o Eclipse peça para selecionar uma classe, selecione DesktopLauncher.java
 
